@@ -38,7 +38,7 @@ export default function Weather() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-blue-100 p-6">
+    <div className="min-h-screen flex flex-col items-center justify-center bg-blue-600 p-6">
       
       <h1 className="text-3xl font-bold mb-4">Weather App 🌦</h1>
 
@@ -61,7 +61,7 @@ export default function Weather() {
       {error && <p className="text-red-500">{error}</p>}
 
       {weather && (
-        <div className="bg-white p-6 rounded shadow mt-4 text-center">
+        <div className="bg-blue-400 p-6 rounded shadow mt-4 text-center">
           <h2 className="text-xl font-bold">{weather.city}</h2>
           <p className="text-lg">🌡 Temp: {weather.temp}°C</p>
           <p>💨 Wind: {weather.wind} km/h</p>
